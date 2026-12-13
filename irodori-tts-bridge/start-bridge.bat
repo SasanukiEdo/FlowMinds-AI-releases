@@ -15,8 +15,8 @@ REM   cpu   : no NVIDIA GPU (works, but very slow)
 set IRODORI_EXTRA=cu128
 
 REM --- Model (optional) ----------------------------------------
-REM   Default: Aratako/Irodori-TTS-v4-Small
-REM   To use v3 instead, remove "REM " from the next two lines.
+REM   Default: chosen from your Irodori-TTS version (v5-Small or v4-Small)
+REM   To use v3 instead (needs the v4 code), remove "REM " from the next two lines.
 REM set IRODORI_CHECKPOINT_IRODORI=Aratako/Irodori-TTS-500M-v3
 REM set IRODORI_CHECKPOINT_VOICEDESIGN=Aratako/Irodori-TTS-600M-v3-VoiceDesign
 

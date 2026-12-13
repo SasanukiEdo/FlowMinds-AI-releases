@@ -112,7 +112,7 @@ FlowMinds-AI/
 
 ### Irodori-TTS（ローカル音声合成）
 
-音声合成エンジン [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) を FlowMinds で使うためのブリッジ（中継プログラム）を配布しています。v4 / v3 対応。
+音声合成エンジン [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) を FlowMinds で使うためのブリッジ（中継プログラム）を配布しています。v5 / v4 / v3 対応（v3 は v4 の本体で使います）。
 
 - ダウンロード: [irodori-tts-bridge.zip](https://github.com/SasanukiEdo/FlowMinds-AI-releases/raw/main/irodori-tts-bridge/irodori-tts-bridge.zip)
 - 導入手順: [irodori-tts-bridge/README.md](irodori-tts-bridge/README.md)
